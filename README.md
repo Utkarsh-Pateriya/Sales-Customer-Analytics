@@ -75,3 +75,11 @@ Sales_Customer_Analytics/
 ├── Documentation/
 └── README.md
 ```
+## Dashboard Preview
+## Dashboard Preview
+
+### Sales Overview
+![Sales Overview Dashboard](Documentation/Screenshots/Sales%20%26%20Customer%20Analytics.png)
+
+### Customer Analysis
+![Customer Analysis Dashboard](Documentation/Screenshots/Customer%20Analysis%20Dashboard.png)
