@@ -75,7 +75,7 @@ Sales_Customer_Analytics/
 ├── Documentation/
 └── README.md
 ```
-## Dashboard Preview
+
 ## Dashboard Preview
 
 ### Sales Overview
